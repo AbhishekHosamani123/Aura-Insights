@@ -1,0 +1,102 @@
+product_id,review_id,review_text,rating,date
+PROD-001,REV-000001,"Great product! The quality is excellent and delivery was fast. Highly recommend.",5,2024-01-15
+PROD-002,REV-000002,"The price is too high for what you get. Quality is okay but not worth the money.",2,2024-01-16
+PROD-001,REV-000003,"Amazing design and performance. Battery life is impressive. Love it!",5,2024-01-17
+PROD-003,REV-000004,"Customer service was terrible. Had to wait days for a response. Product works fine though.",3,2024-01-18
+PROD-002,REV-000005,"Screen is beautiful and sound quality is great. Easy to use interface.",4,2024-01-19
+PROD-004,REV-000006,"Cheaply made product. Broke after a week. Waste of money.",1,2024-01-20
+PROD-001,REV-000007,"Fast shipping and good value for money. The design could be better.",4,2024-01-21
+PROD-003,REV-000008,"Outstanding performance and premium quality. Worth every penny.",5,2024-01-22
+PROD-005,REV-000009,"The battery dies too quickly. Otherwise, the product is decent.",3,2024-01-23
+PROD-002,REV-000010,"Excellent customer service! They responded quickly and solved my issue.",5,2024-01-24
+PROD-001,REV-000011,"Good quality but the price is a bit expensive. Delivery was on time.",4,2024-01-25
+PROD-004,REV-000012,"Poor quality product. Screen cracked easily and sound is terrible.",2,2024-01-26
+PROD-003,REV-000013,"Love the design! It's beautiful and the performance is great.",5,2024-01-27
+PROD-005,REV-000014,"Average product. Nothing special but it works as expected.",3,2024-01-28
+PROD-002,REV-000015,"Fast delivery and good packaging. The product quality is excellent.",5,2024-01-29
+PROD-001,REV-000016,"The price is reasonable and the quality is good. Happy with purchase.",4,2024-01-30
+PROD-003,REV-000017,"Terrible customer service. No response to my emails. Product is okay.",2,2024-02-01
+PROD-004,REV-000018,"Great battery life! The screen is clear and the design is modern.",5,2024-02-02
+PROD-005,REV-000019,"The sound quality is poor and the screen is dim. Not worth buying.",2,2024-02-03
+PROD-002,REV-000020,"Excellent product! Fast performance and easy to use. Highly satisfied.",5,2024-02-04
+PROD-001,REV-000021,"Good value for money. Quality is decent and delivery was fast.",4,2024-02-05
+PROD-003,REV-000022,"The design is outdated but the performance is still good.",3,2024-02-06
+PROD-004,REV-000023,"Poor delivery experience. Package arrived damaged. Product works though.",3,2024-02-07
+PROD-005,REV-000024,"Amazing sound quality! The battery lasts long and the screen is bright.",5,2024-02-08
+PROD-002,REV-000025,"The price is too high. Quality is good but not worth the cost.",3,2024-02-09
+PROD-001,REV-000026,"Great customer service and fast shipping. Product quality is excellent.",5,2024-02-10
+PROD-003,REV-000027,"The battery life is disappointing. Everything else is fine.",3,2024-02-11
+PROD-004,REV-000028,"Cheap quality. Screen broke after a few days. Very disappointed.",1,2024-02-12
+PROD-005,REV-000029,"Good design and performance. The price is reasonable.",4,2024-02-13
+PROD-002,REV-000030,"Excellent quality and fast delivery. Customer service is responsive.",5,2024-02-14
+PROD-001,REV-000031,"The sound is not loud enough. Otherwise, the product is good.",3,2024-02-15
+PROD-003,REV-000032,"Beautiful design! The screen is clear and the performance is fast.",5,2024-02-16
+PROD-004,REV-000033,"Terrible product quality. Broke within a week. Waste of money.",1,2024-02-17
+PROD-005,REV-000034,"Good value for the price. Delivery was on time and packaging was good.",4,2024-02-18
+PROD-002,REV-000035,"The customer service is slow to respond. Product quality is decent.",3,2024-02-19
+PROD-001,REV-000036,"Amazing battery life! The design is modern and the screen is beautiful.",5,2024-02-20
+PROD-003,REV-000037,"The price is expensive but the quality justifies it. Good purchase.",4,2024-02-21
+PROD-004,REV-000038,"Poor screen quality. The sound is okay but overall not satisfied.",2,2024-02-22
+PROD-005,REV-000039,"Fast performance and easy to use. The design could be better though.",4,2024-02-23
+PROD-002,REV-000040,"Excellent product! Great quality and fast delivery. Highly recommend.",5,2024-02-24
+PROD-001,REV-000041,"The battery dies quickly. Customer service was helpful though.",3,2024-02-25
+PROD-003,REV-000042,"Good quality product. The price is reasonable and delivery was fast.",4,2024-02-26
+PROD-004,REV-000043,"Terrible sound quality. The screen is dim and the design is poor.",2,2024-02-27
+PROD-005,REV-000044,"Great design and performance! The battery life is impressive.",5,2024-02-28
+PROD-002,REV-000045,"The price is too high for what you get. Quality is average.",3,2024-03-01
+PROD-001,REV-000046,"Excellent customer service! They resolved my issue quickly.",5,2024-03-02
+PROD-003,REV-000047,"The screen is beautiful and the sound quality is great. Love it!",5,2024-03-03
+PROD-004,REV-000048,"Poor delivery. Package arrived late and damaged. Product works though.",3,2024-03-04
+PROD-005,REV-000049,"Good value for money. Quality is decent and easy to use.",4,2024-03-05
+PROD-002,REV-000050,"The battery life is excellent! The design is modern and performance is fast.",5,2024-03-06
+PROD-001,REV-000051,"Fast shipping and good packaging. The product quality is good.",4,2024-03-07
+PROD-003,REV-000052,"The price is reasonable. Quality is good but could be better.",3,2024-03-08
+PROD-004,REV-000053,"Terrible quality. Screen cracked easily and sound is poor.",1,2024-03-09
+PROD-005,REV-000054,"Amazing performance! The screen is clear and the design is beautiful.",5,2024-03-10
+PROD-002,REV-000055,"The customer service is unresponsive. Product quality is okay.",2,2024-03-11
+PROD-001,REV-000056,"Great battery life and fast performance. The design is excellent.",5,2024-03-12
+PROD-003,REV-000057,"Good quality product. The price is fair and delivery was on time.",4,2024-03-13
+PROD-004,REV-000058,"Poor sound quality. The screen is okay but overall disappointed.",2,2024-03-14
+PROD-005,REV-000059,"Excellent product! Fast delivery and great customer service.",5,2024-03-15
+PROD-002,REV-000060,"The price is expensive. Quality is good but not worth the cost.",3,2024-03-16
+PROD-001,REV-000061,"Beautiful design and great performance. The screen is clear.",5,2024-03-17
+PROD-003,REV-000062,"The battery dies too quickly. Otherwise, the product is decent.",3,2024-03-18
+PROD-004,REV-000063,"Cheap quality. Broke after a few days. Very disappointed.",1,2024-03-19
+PROD-005,REV-000064,"Good value for money. Quality is decent and easy to use.",4,2024-03-20
+PROD-002,REV-000065,"Excellent quality and fast delivery. Customer service is responsive.",5,2024-03-21
+PROD-001,REV-000066,"The sound is not loud enough. The design is good though.",3,2024-03-22
+PROD-003,REV-000067,"Great design and performance! The battery life is impressive.",5,2024-03-23
+PROD-004,REV-000068,"Terrible product quality. Screen broke easily. Waste of money.",1,2024-03-24
+PROD-005,REV-000069,"Fast performance and good quality. The price is reasonable.",4,2024-03-25
+PROD-002,REV-000070,"The customer service is slow. Product quality is good though.",3,2024-03-26
+PROD-001,REV-000071,"Amazing battery life! The screen is beautiful and the design is modern.",5,2024-03-27
+PROD-003,REV-000072,"Good quality product. The price is fair and delivery was fast.",4,2024-03-28
+PROD-004,REV-000073,"Poor screen quality. The sound is okay but not satisfied.",2,2024-03-29
+PROD-005,REV-000074,"Excellent product! Great quality and fast delivery. Highly recommend.",5,2024-03-30
+PROD-002,REV-000075,"The price is too high. Quality is good but not worth it.",3,2024-03-31
+PROD-001,REV-000076,"Great customer service and fast shipping. Product quality is excellent.",5,2024-04-01
+PROD-003,REV-000077,"The battery life is disappointing. Everything else is fine.",3,2024-04-02
+PROD-004,REV-000078,"Cheap quality. Screen broke after a few days. Very disappointed.",1,2024-04-03
+PROD-005,REV-000079,"Good design and performance. The price is reasonable.",4,2024-04-04
+PROD-002,REV-000080,"Excellent quality and fast delivery. Customer service is responsive.",5,2024-04-05
+PROD-001,REV-000081,"The sound is not loud enough. Otherwise, the product is good.",3,2024-04-06
+PROD-003,REV-000082,"Beautiful design! The screen is clear and the performance is fast.",5,2024-04-07
+PROD-004,REV-000083,"Terrible product quality. Broke within a week. Waste of money.",1,2024-04-08
+PROD-005,REV-000084,"Good value for the price. Delivery was on time and packaging was good.",4,2024-04-09
+PROD-002,REV-000085,"The customer service is slow to respond. Product quality is decent.",3,2024-04-10
+PROD-001,REV-000086,"Amazing battery life! The design is modern and the screen is beautiful.",5,2024-04-11
+PROD-003,REV-000087,"The price is expensive but the quality justifies it. Good purchase.",4,2024-04-12
+PROD-004,REV-000088,"Poor screen quality. The sound is okay but overall not satisfied.",2,2024-04-13
+PROD-005,REV-000089,"Fast performance and easy to use. The design could be better though.",4,2024-04-14
+PROD-002,REV-000090,"Excellent product! Great quality and fast delivery. Highly recommend.",5,2024-04-15
+PROD-001,REV-000091,"The battery dies quickly. Customer service was helpful though.",3,2024-04-16
+PROD-003,REV-000092,"Good quality product. The price is reasonable and delivery was fast.",4,2024-04-17
+PROD-004,REV-000093,"Terrible sound quality. The screen is dim and the design is poor.",2,2024-04-18
+PROD-005,REV-000094,"Great design and performance! The battery life is impressive.",5,2024-04-19
+PROD-002,REV-000095,"The price is too high for what you get. Quality is average.",3,2024-04-20
+PROD-001,REV-000096,"Excellent customer service! They resolved my issue quickly.",5,2024-04-21
+PROD-003,REV-000097,"The screen is beautiful and the sound quality is great. Love it!",5,2024-04-22
+PROD-004,REV-000098,"Poor delivery. Package arrived late and damaged. Product works though.",3,2024-04-23
+PROD-005,REV-000099,"Good value for money. Quality is decent and easy to use.",4,2024-04-24
+PROD-002,REV-000100,"The battery life is excellent! The design is modern and performance is fast.",5,2024-04-25
+
