@@ -12,6 +12,22 @@ const USERS = {
     joinDate: '2024-01-15',
     organization: 'Tech Corp',
   },
+  'abhishekhosamani522@gmail.com': {
+    email: 'abhishekhosamani522@gmail.com',
+    password: '12345678',
+    name: 'Abhishek Hosamani',
+    role: 'Analyst',
+    joinDate: '2024-01-20',
+    organization: 'Tech Corp',
+  },
+  'Gubbii@123': {
+    email: 'Gubbii@123',
+    password: '12345678',
+    name: 'Gubbii',
+    role: 'Analyst',
+    joinDate: '2024-01-25',
+    organization: 'Tech Corp',
+  },
 }
 
 export function AuthProvider({ children }) {
